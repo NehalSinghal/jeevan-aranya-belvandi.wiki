@@ -1,4 +1,3 @@
-
 # Jeevan Aranya Belvandi
 
 ##  2021-09-17 
@@ -29,19 +28,32 @@
 24. Amazon is also only in supply chain management. 
 25. Prateek. Online. Core Team Management weak. Sometimes it takes time to establish. Atleast two years to establish a business. 
 26. Belvandi to Pune Chhota Hathi price. Distribution. Make people farmers. Terrace farming. All kinds of plants. 
-27. Office going guy has terrace vacant. Make it workable for these people. Khetify from IIT KGP guys in Gurgaon. Highly monetized.
-28. Make Belvandi base. Handle Pune from Belvandi. 
-29. Black pepper also sowed. 3-4 places black pepper planted. 
-30. Black pepper development in dome. Unni Nair in Kerala. Dense forest in his house.  
-31. Neem was not growing. Mahaneem as an alternative growing in Dehradun. Looks somewhat like Neem. Color lighter than Neem. Used for plywood. Belvandi also has Mahaneem. Turmeric. Black pepper at Mahaneem roots. 
-32. Snakes not seen at Belvandi farm. 
-33. Bamboo and bananas to be planted. <span style='color:#ff0000;'>**TODO**</span>
-34. What is the aim? Clarity in aim is required. Talk with core team required. Vision for ten years. Write on paper. Right now it's crisis management. 
-35. Amla 8/- per kg in a friend's farm. It was through contractor. That was how it had to be sold. 
-36. Who's farm? Whether a federation or common decision regulated on all? 
+27. Example Case: Office going guys have terrace vacant. Make it workable for these people. Khetify from IIT KGP guys in Gurgaon. Highly monetized.
+28. People seeking counsel from Brahmi Ji for ideal terrace garden. 
+29. Make Belvandi base. Handle Pune from Belvandi. 
+30. Black pepper also sowed. 3-4 places black pepper planted. 
+31. Black pepper development in dome. Unni Nair in Kerala. Dense forest in his house.  
+32. Neem was not growing. Mahaneem as an alternative growing in Dehradun. Looks somewhat like Neem. Color lighter than Neem. Used for plywood. Belvandi also has Mahaneem. Turmeric. Black pepper at Mahaneem roots. 
+33. Snakes not seen at Belvandi farm. 
+34. Bamboo and bananas to be planted. <span style='color:#ff0000;'>**TODO**</span>
+35. What is the aim? Clarity in aim is required. Talk with core team required. Vision for ten years. Write on paper. Right now it's crisis management. 
+36. Amla 8/- per kg in a friend's farm. It was through contractor. That was how it had to be sold. 
+37. Who's farm? Whether a federation or common decision regulated on all? 
 
 ### Areas of Concern 
 
 - [ ] Core Team Management Decisions
 - [ ] Marketing and Revenue Generation
 - [ ] Plants TODO: Dragon Fruit, also Bamboo and Bananas suggested. 
+
+### Suggestions 
+
+- Amla
+- [ ] Bamboo. Bamboo Dome. 
+- Bananas
+- [ ] Moringa. Processing and Supply Chain. 
+- Right variety of Jackfruit
+- Lemon Grass. Terrace farming. 
+- Citronella
+- Belvandi as base to manage Pune market. 
+- [ ] Aim of Farming at Belvandi to be clear. 
